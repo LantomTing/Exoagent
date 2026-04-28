@@ -1,0 +1,10 @@
+model:
+  backbone: patchtst
+  input_len: 96
+  pred_len: 24
+  max_lag_k: 24
+  agent_hidden: 128
+  var_threshold: 0.5
+  policy_type: differentiable
+  use_llm_policy: false
+  policy_temperature: 1.0

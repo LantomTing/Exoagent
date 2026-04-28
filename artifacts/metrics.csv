@@ -1,0 +1,10 @@
+metric,value
+mse,4.200202054786115
+mae,1.5662721669691633
+rmse,1.8911008258631112
+mape,2393627.612438049
+smape,0.24570149450852116
+n_samples,3365
+n_batches,106
+checkpoint,artifacts\checkpoints\step20\best.pt
+split,test

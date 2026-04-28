@@ -1,0 +1,29 @@
+# Core runtime
+python-dateutil>=2.9.0
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+pyyaml>=6.0
+omegaconf>=2.3
+
+# Deep learning
+torch>=2.3
+tensorboard>=2.16
+
+# Logging and CLI
+loguru>=0.7
+typer>=0.12
+
+# Visualization (optional but recommended)
+matplotlib>=3.8
+seaborn>=0.13
+
+# Testing and code quality
+pytest>=8.0
+ruff>=0.5
+black>=24.0
+
+# LLM policy (reserved for later phases)
+openai>=1.0.0
+tenacity>=8.2.0
+diskcache>=5.6.3

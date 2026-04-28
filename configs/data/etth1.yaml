@@ -1,0 +1,15 @@
+data:
+  name: ETTh1
+  raw_path: data/raw/ETTh1/ETTh1.csv
+  target_col: OT
+  exog_cols: []
+  time_col: date
+  alignment:
+    add_missing_time: true
+    time_freq: 1h
+  missing:
+    strategy: ffill_bfill
+    fallback: mean
+  train_ratio: 0.7
+  val_ratio: 0.1
+  test_ratio: 0.2

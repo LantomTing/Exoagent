@@ -1,0 +1,9 @@
+defaults:
+  model: patchtst
+  data: etth1
+  train: default
+  exp: default
+
+runtime:
+  project_name: exoagent
+  output_dir: artifacts

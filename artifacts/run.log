@@ -1,0 +1,289 @@
+2026-04-27 11:27:04 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 11:27:04 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 11:27:04 | INFO | exoagent | Device: cpu
+2026-04-27 11:27:04 | INFO | exoagent | AMP enabled: False
+2026-04-27 11:27:04 | INFO | exoagent | Seed: 42
+2026-04-27 11:27:04 | INFO | exoagent | Deterministic: True
+2026-04-27 11:27:04 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 11:27:04 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 11:27:04 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 11:39:59 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 11:39:59 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 11:39:59 | INFO | exoagent | Device: cpu
+2026-04-27 11:39:59 | INFO | exoagent | AMP enabled: False
+2026-04-27 11:39:59 | INFO | exoagent | Seed: 42
+2026-04-27 11:39:59 | INFO | exoagent | Deterministic: True
+2026-04-27 11:39:59 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 11:39:59 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 11:39:59 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 11:42:52 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 11:42:52 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 11:42:52 | INFO | exoagent | Device: cpu
+2026-04-27 11:42:52 | INFO | exoagent | AMP enabled: False
+2026-04-27 11:42:52 | INFO | exoagent | Seed: 42
+2026-04-27 11:42:52 | INFO | exoagent | Deterministic: True
+2026-04-27 11:42:52 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 11:42:52 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 11:42:52 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 11:46:22 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 11:46:22 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 11:46:22 | INFO | exoagent | Device: cpu
+2026-04-27 11:46:22 | INFO | exoagent | AMP enabled: False
+2026-04-27 11:46:22 | INFO | exoagent | Seed: 42
+2026-04-27 11:46:22 | INFO | exoagent | Deterministic: True
+2026-04-27 11:46:22 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 11:46:22 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 11:46:22 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 11:51:32 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 11:51:32 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 11:51:32 | INFO | exoagent | Device: cpu
+2026-04-27 11:51:32 | INFO | exoagent | AMP enabled: False
+2026-04-27 11:51:32 | INFO | exoagent | Seed: 42
+2026-04-27 11:51:32 | INFO | exoagent | Deterministic: True
+2026-04-27 11:51:32 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 11:51:32 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 11:51:32 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 11:51:52 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 11:51:52 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 11:51:52 | INFO | exoagent | Device: cpu
+2026-04-27 11:51:52 | INFO | exoagent | AMP enabled: False
+2026-04-27 11:51:52 | INFO | exoagent | Seed: 42
+2026-04-27 11:51:52 | INFO | exoagent | Deterministic: True
+2026-04-27 11:51:52 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 11:51:52 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 11:51:52 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 15:15:51 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 15:15:51 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 15:15:51 | INFO | exoagent | Device: cpu
+2026-04-27 15:15:51 | INFO | exoagent | AMP enabled: False
+2026-04-27 15:15:51 | INFO | exoagent | Seed: 42
+2026-04-27 15:15:51 | INFO | exoagent | Deterministic: True
+2026-04-27 15:15:51 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 15:15:51 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 15:15:51 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 15:19:31 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 15:19:31 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 15:19:31 | INFO | exoagent | Device: cpu
+2026-04-27 15:19:31 | INFO | exoagent | AMP enabled: False
+2026-04-27 15:19:31 | INFO | exoagent | Seed: 42
+2026-04-27 15:19:31 | INFO | exoagent | Deterministic: True
+2026-04-27 15:19:31 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 15:19:31 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 15:19:31 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 21:39:53 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 21:39:53 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 21:39:53 | INFO | exoagent | Device: cpu
+2026-04-27 21:39:53 | INFO | exoagent | AMP enabled: False
+2026-04-27 21:39:53 | INFO | exoagent | Seed: 42
+2026-04-27 21:39:53 | INFO | exoagent | Deterministic: True
+2026-04-27 21:39:53 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 21:39:53 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 21:39:53 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 21:43:56 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 21:43:56 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 21:43:56 | INFO | exoagent | Device: cpu
+2026-04-27 21:43:56 | INFO | exoagent | AMP enabled: False
+2026-04-27 21:43:56 | INFO | exoagent | Seed: 42
+2026-04-27 21:43:56 | INFO | exoagent | Deterministic: True
+2026-04-27 21:43:56 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 21:43:56 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 21:43:56 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 21:50:27 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 21:50:27 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 21:50:27 | INFO | exoagent | Device: cpu
+2026-04-27 21:50:27 | INFO | exoagent | AMP enabled: False
+2026-04-27 21:50:27 | INFO | exoagent | Seed: 42
+2026-04-27 21:50:27 | INFO | exoagent | Deterministic: True
+2026-04-27 21:50:27 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 21:50:27 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 21:50:27 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 21:58:16 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 21:58:16 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 21:58:16 | INFO | exoagent | Device: cpu
+2026-04-27 21:58:16 | INFO | exoagent | AMP enabled: False
+2026-04-27 21:58:16 | INFO | exoagent | Seed: 42
+2026-04-27 21:58:16 | INFO | exoagent | Deterministic: True
+2026-04-27 21:58:16 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 21:58:16 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 21:58:16 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 22:01:38 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 22:01:38 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 22:01:38 | INFO | exoagent | Device: cpu
+2026-04-27 22:01:38 | INFO | exoagent | AMP enabled: False
+2026-04-27 22:01:38 | INFO | exoagent | Seed: 42
+2026-04-27 22:01:38 | INFO | exoagent | Deterministic: True
+2026-04-27 22:01:38 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 22:01:38 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 22:01:38 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-27 22:10:57 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-27 22:10:57 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-27 22:10:57 | INFO | exoagent | Device: cpu
+2026-04-27 22:10:57 | INFO | exoagent | AMP enabled: False
+2026-04-27 22:10:57 | INFO | exoagent | Seed: 42
+2026-04-27 22:10:57 | INFO | exoagent | Deterministic: True
+2026-04-27 22:10:57 | INFO | exoagent | cudnn.deterministic: True
+2026-04-27 22:10:57 | INFO | exoagent | cudnn.benchmark: False
+2026-04-27 22:10:57 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 09:13:34 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 09:13:34 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 09:13:34 | INFO | exoagent | Device: cpu
+2026-04-28 09:13:34 | INFO | exoagent | AMP enabled: False
+2026-04-28 09:13:34 | INFO | exoagent | Seed: 42
+2026-04-28 09:13:34 | INFO | exoagent | Deterministic: True
+2026-04-28 09:13:34 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 09:13:34 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 09:13:34 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 09:14:30 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 09:14:30 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 09:14:30 | INFO | exoagent | Device: cpu
+2026-04-28 09:14:30 | INFO | exoagent | AMP enabled: False
+2026-04-28 09:14:30 | INFO | exoagent | Seed: 42
+2026-04-28 09:14:30 | INFO | exoagent | Deterministic: True
+2026-04-28 09:14:30 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 09:14:30 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 09:14:30 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 09:31:23 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 09:31:23 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 09:31:23 | INFO | exoagent | Device: cpu
+2026-04-28 09:31:23 | INFO | exoagent | AMP enabled: False
+2026-04-28 09:31:23 | INFO | exoagent | Seed: 42
+2026-04-28 09:31:23 | INFO | exoagent | Deterministic: True
+2026-04-28 09:31:23 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 09:31:23 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 09:31:23 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 09:32:05 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 09:32:05 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 09:32:05 | INFO | exoagent | Device: cpu
+2026-04-28 09:32:05 | INFO | exoagent | AMP enabled: False
+2026-04-28 09:32:05 | INFO | exoagent | Seed: 42
+2026-04-28 09:32:05 | INFO | exoagent | Deterministic: True
+2026-04-28 09:32:05 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 09:32:05 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 09:32:05 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 09:37:30 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 09:37:30 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 09:37:30 | INFO | exoagent | Device: cpu
+2026-04-28 09:37:30 | INFO | exoagent | AMP enabled: False
+2026-04-28 09:37:30 | INFO | exoagent | Seed: 42
+2026-04-28 09:37:30 | INFO | exoagent | Deterministic: True
+2026-04-28 09:37:30 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 09:37:30 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 09:37:30 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 09:48:22 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 09:48:22 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 09:48:22 | INFO | exoagent | Device: cpu
+2026-04-28 09:48:22 | INFO | exoagent | AMP enabled: False
+2026-04-28 09:48:22 | INFO | exoagent | Seed: 42
+2026-04-28 09:48:22 | INFO | exoagent | Deterministic: True
+2026-04-28 09:48:22 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 09:48:22 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 09:48:22 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 09:52:29 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 09:52:29 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 09:52:29 | INFO | exoagent | Device: cpu
+2026-04-28 09:52:29 | INFO | exoagent | AMP enabled: False
+2026-04-28 09:52:29 | INFO | exoagent | Seed: 42
+2026-04-28 09:52:29 | INFO | exoagent | Deterministic: True
+2026-04-28 09:52:29 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 09:52:29 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 09:52:29 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 09:59:42 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 09:59:42 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 09:59:42 | INFO | exoagent | Device: cpu
+2026-04-28 09:59:42 | INFO | exoagent | AMP enabled: False
+2026-04-28 09:59:42 | INFO | exoagent | Seed: 42
+2026-04-28 09:59:42 | INFO | exoagent | Deterministic: True
+2026-04-28 09:59:42 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 09:59:42 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 09:59:42 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 10:16:15 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 10:16:15 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 10:16:15 | INFO | exoagent | Device: cpu
+2026-04-28 10:16:15 | INFO | exoagent | AMP enabled: False
+2026-04-28 10:16:15 | INFO | exoagent | Seed: 42
+2026-04-28 10:16:15 | INFO | exoagent | Deterministic: True
+2026-04-28 10:16:15 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 10:16:15 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 10:16:15 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 10:27:33 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 10:27:33 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 10:27:33 | INFO | exoagent | Device: cpu
+2026-04-28 10:27:33 | INFO | exoagent | AMP enabled: False
+2026-04-28 10:27:33 | INFO | exoagent | Seed: 42
+2026-04-28 10:27:33 | INFO | exoagent | Deterministic: True
+2026-04-28 10:27:33 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 10:27:33 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 10:27:33 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 10:30:32 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 10:30:32 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 10:30:32 | INFO | exoagent | Device: cpu
+2026-04-28 10:30:32 | INFO | exoagent | AMP enabled: False
+2026-04-28 10:30:32 | INFO | exoagent | Seed: 42
+2026-04-28 10:30:32 | INFO | exoagent | Deterministic: True
+2026-04-28 10:30:32 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 10:30:32 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 10:30:32 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 10:31:01 | INFO | exoagent | step13_checkpoint_saved epoch=1 val_mae=0.885918 path=artifacts\checkpoints\step13\best.pt
+2026-04-28 10:31:01 | INFO | exoagent | step13_epoch=001 train_loss=33.761206 val_loss=1.420812 val_mae=0.885918 val_mse=1.419374
+2026-04-28 10:31:01 | INFO | exoagent | step13_bad_epochs=0 patience=1
+2026-04-28 10:31:29 | INFO | exoagent | step13_checkpoint_saved epoch=2 val_mae=0.876303 path=artifacts\checkpoints\step13\best.pt
+2026-04-28 10:31:29 | INFO | exoagent | step13_epoch=002 train_loss=5.230263 val_loss=1.375627 val_mae=0.876303 val_mse=1.374211
+2026-04-28 10:31:29 | INFO | exoagent | step13_bad_epochs=0 patience=1
+2026-04-28 10:31:52 | INFO | exoagent | step13_checkpoint_saved epoch=3 val_mae=0.866099 path=artifacts\checkpoints\step13\best.pt
+2026-04-28 10:31:52 | INFO | exoagent | step13_epoch=003 train_loss=5.186787 val_loss=1.354225 val_mae=0.866099 val_mse=1.352834
+2026-04-28 10:31:52 | INFO | exoagent | step13_bad_epochs=0 patience=1
+2026-04-28 10:56:49 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 10:56:49 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 10:56:49 | INFO | exoagent | Device: cpu
+2026-04-28 10:56:49 | INFO | exoagent | AMP enabled: False
+2026-04-28 10:56:49 | INFO | exoagent | Seed: 42
+2026-04-28 10:56:49 | INFO | exoagent | Deterministic: True
+2026-04-28 10:56:49 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 10:56:49 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 10:56:49 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 10:56:49 | INFO | exoagent | STEP14 train attempt with batch_size=32
+2026-04-28 11:01:23 | INFO | exoagent | step13_checkpoint_saved epoch=1 val_mae=1.340950 path=artifacts\checkpoints\step13\best.pt
+2026-04-28 11:01:23 | INFO | exoagent | step13_epoch=001 train_loss=35.268186 val_loss=3.170734 val_mae=1.340950 val_mse=3.167750
+2026-04-28 11:01:23 | INFO | exoagent | step13_bad_epochs=0 patience=10
+2026-04-28 11:07:04 | INFO | exoagent | step13_checkpoint_saved epoch=2 val_mae=1.329625 path=artifacts\checkpoints\step13\best.pt
+2026-04-28 11:07:04 | INFO | exoagent | step13_epoch=002 train_loss=12.105682 val_loss=3.110436 val_mae=1.329625 val_mse=3.107737
+2026-04-28 11:07:04 | INFO | exoagent | step13_bad_epochs=0 patience=10
+2026-04-28 11:08:10 | INFO | exoagent | step13_checkpoint_saved epoch=3 val_mae=1.325955 path=artifacts\checkpoints\step13\best.pt
+2026-04-28 11:08:10 | INFO | exoagent | step13_epoch=003 train_loss=10.993988 val_loss=3.102682 val_mae=1.325955 val_mse=3.101577
+2026-04-28 11:08:10 | INFO | exoagent | step13_bad_epochs=0 patience=10
+2026-04-28 14:47:29 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 14:47:29 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 14:47:29 | INFO | exoagent | Device: cpu
+2026-04-28 14:47:29 | INFO | exoagent | AMP enabled: False
+2026-04-28 14:47:29 | INFO | exoagent | Seed: 42
+2026-04-28 14:47:29 | INFO | exoagent | Deterministic: True
+2026-04-28 14:47:29 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 14:47:29 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 14:47:29 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 14:49:08 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 14:49:08 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 14:49:08 | INFO | exoagent | Device: cpu
+2026-04-28 14:49:08 | INFO | exoagent | AMP enabled: False
+2026-04-28 14:49:08 | INFO | exoagent | Seed: 42
+2026-04-28 14:49:08 | INFO | exoagent | Deterministic: True
+2026-04-28 14:49:08 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 14:49:08 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 14:49:08 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 14:49:30 | INFO | exoagent | Runtime initialized for Step 3.
+2026-04-28 14:49:30 | INFO | exoagent | Python executable: C:\Users\dgndd\.conda\envs\Exoagent\python.exe
+2026-04-28 14:49:30 | INFO | exoagent | Device: cpu
+2026-04-28 14:49:30 | INFO | exoagent | AMP enabled: False
+2026-04-28 14:49:30 | INFO | exoagent | Seed: 42
+2026-04-28 14:49:30 | INFO | exoagent | Deterministic: True
+2026-04-28 14:49:30 | INFO | exoagent | cudnn.deterministic: True
+2026-04-28 14:49:30 | INFO | exoagent | cudnn.benchmark: False
+2026-04-28 14:49:30 | INFO | exoagent | Fingerprint: {'numpy_rand': 0.37454012, 'torch_rand': 0.88226926}
+2026-04-28 15:09:01 | INFO | exoagent-step20 | Step20 seed set: 42
+2026-04-28 15:09:01 | INFO | exoagent-step20 | step20_train_attempt batch_size=32
+2026-04-28 15:10:22 | INFO | exoagent-step20 | step13_checkpoint_saved epoch=1 val_mae=1.293101 path=artifacts\checkpoints\step20\best.pt
+2026-04-28 15:10:22 | INFO | exoagent-step20 | step13_epoch=001 train_loss=33.419467 val_loss=2.980423 val_mae=1.293101 val_mse=2.977898
+2026-04-28 15:10:22 | INFO | exoagent-step20 | step13_bad_epochs=0 patience=10
+2026-04-28 15:11:35 | INFO | exoagent-step20 | step13_epoch=002 train_loss=12.037989 val_loss=3.053798 val_mae=1.320261 val_mse=3.053049
+2026-04-28 15:11:35 | INFO | exoagent-step20 | step13_bad_epochs=1 patience=10
+2026-04-28 15:12:49 | INFO | exoagent-step20 | step13_epoch=003 train_loss=10.825040 val_loss=3.018854 val_mae=1.318281 val_mse=3.018745
+2026-04-28 15:12:49 | INFO | exoagent-step20 | step13_bad_epochs=2 patience=10

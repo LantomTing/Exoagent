@@ -1,0 +1,154 @@
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+import sys
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from src.utils.config import load_config, config_to_yaml
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Run Step 15 evaluation and export metrics reports.")
+    parser.add_argument(
+        "--config",
+        type=str,
+        default="configs/default.yaml",
+        help="Path to base config file.",
+    )
+    parser.add_argument(
+        "--set",
+        dest="overrides",
+        action="append",
+        default=[],
+        help="Dotlist override, e.g. --set train.batch_size=16",
+    )
+    parser.add_argument(
+        "--checkpoint",
+        type=str,
+        default=None,
+        help="Optional model checkpoint path for test-time evaluation. If missing, use best.ckpt from default run dir when exists.",
+    )
+    parser.add_argument(
+        "--input-len",
+        type=int,
+        default=None,
+        help="Override model input length for evaluation.",
+    )
+    parser.add_argument(
+        "--pred-len",
+        type=int,
+        default=None,
+        help="Override prediction horizon for evaluation.",
+    )
+    parser.add_argument(
+        "--batch-size",
+        type=int,
+        default=None,
+        help="Batch size for test dataloader. Default from config train.batch_size.",
+    )
+    parser.add_argument(
+        "--policy-type",
+        choices=("differentiable", "llm"),
+        default="differentiable",
+        help="Policy type for model forward.",
+    )
+    parser.add_argument(
+        "--policy-temperature",
+        type=float,
+        default=1.0,
+        help="Temperature for mock LLM policy.",
+    )
+    parser.add_argument(
+        "--agent-hidden",
+        type=int,
+        default=None,
+        help="Agent policy hidden size. By default uses config value unless checkpoint model config is used.",
+    )
+    parser.add_argument(
+        "--forecaster-hidden",
+        type=int,
+        default=128,
+        help="Forecaster hidden size.",
+    )
+    parser.add_argument(
+        "--forecaster-dropout",
+        type=float,
+        default=0.1,
+        help="Forecaster dropout.",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=str,
+        default=None,
+        help="Directory for metrics.json and metrics.csv. Defaults to config runtime.output_dir.",
+    )
+    parser.add_argument(
+        "--force-cpu",
+        action="store_true",
+        help="Force CPU for evaluation.",
+    )
+    parser.add_argument(
+        "--summary-only",
+        action="store_true",
+        help="Print effective config only and skip metric export.",
+    )
+    parser.add_argument(
+        "--use-checkpoint-model-config",
+        action="store_true",
+        help="Use model config saved in checkpoint when loading, if available.",
+    )
+    return parser.parse_args()
+
+
+def main() -> None:
+    args = parse_args()
+    cfg = load_config(config_path=args.config, overrides=args.overrides)
+
+    if args.summary_only:
+        print("=== Effective Config ===")
+        print(config_to_yaml(cfg))
+        return
+
+    from src.eval.evaluate import evaluate_test_set, save_evaluation_reports
+
+    output_dir = args.output_dir if args.output_dir is not None else cfg.runtime.output_dir
+    input_len = int(args.input_len) if args.input_len is not None else int(cfg.model.input_len)
+    pred_len = int(args.pred_len) if args.pred_len is not None else int(cfg.model.pred_len)
+    batch_size = int(args.batch_size) if args.batch_size is not None else int(cfg.train.batch_size)
+
+    default_ckpt = Path(cfg.runtime.output_dir) / "checkpoints" / "step13" / "best.pt"
+    checkpoint = args.checkpoint
+    if checkpoint is None and default_ckpt.exists():
+        checkpoint = str(default_ckpt)
+
+    result = evaluate_test_set(
+        cfg=cfg,
+        input_len=input_len,
+        pred_len=pred_len,
+        batch_size=batch_size,
+        checkpoint=checkpoint,
+        policy_type=args.policy_type,
+        policy_temperature=args.policy_temperature,
+        agent_hidden=args.agent_hidden,
+        forecaster_hidden=args.forecaster_hidden,
+        forecaster_dropout=args.forecaster_dropout,
+        force_cpu=args.force_cpu,
+        use_checkpoint_model_cfg=args.use_checkpoint_model_cfg,
+    )
+
+    saved = save_evaluation_reports(output_dir=output_dir, output_prefix="", eval_result=result)
+
+    print(
+        "step15_eval_done "
+        f"n_samples={result.n_samples} n_batches={result.n_batches} "
+        f"json={saved['json_path']} csv={saved['csv_path']} "
+        + " ".join([f"{k}={v:.8f}" for k, v in sorted(result.metrics.items())])
+    )
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,14 @@
+train:
+  batch_size: 32
+  epochs: 50
+  lr: 0.001
+  weight_decay: 0.0001
+  use_pred: true
+  use_l1: true
+  use_entropy: true
+  lambda_l1: 0.001
+  lambda_entropy: 0.001
+  amp: true
+  grad_clip: 1.0
+  early_stop_metric: mae
+  early_stop_patience: 10

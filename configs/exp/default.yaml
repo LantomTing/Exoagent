@@ -1,0 +1,5 @@
+exp:
+  seed: 42
+  k_search: [12, 24, 48]
+  num_seeds_dev: 1
+  num_seeds_acceptance: 3
